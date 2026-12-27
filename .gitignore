@@ -1,0 +1,10 @@
+out/
+*.class
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Character pictures stay local
+images/*
+!images/README.md
